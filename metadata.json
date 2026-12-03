@@ -1,0 +1,6 @@
+{
+  "name": "Восточный Базар",
+  "description": "Каталог товаров, корзина и отслеживание заказов с iOS 26 Liquid Glass навигацией.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
